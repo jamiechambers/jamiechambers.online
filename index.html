@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamie Chambers</title>
+<meta name="description" content="Jamie Chambers.">
+<style>
+  :root { --bg: #87ceeb; --bg2: #d4eefb; --fg: #0b2a4a; --muted: #1f4f7a; --accent: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f3a5c; --bg2: #1d6fa5; --fg: #eaf6fd; --muted: #b9dcf2; --accent: #87ceeb; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100svh; display: grid; place-items: center; padding: 24px 16px;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%) fixed; background-color: var(--bg); color: var(--fg);
+    font: 17px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 32rem; }
+  h1 { font-size: clamp(2.2rem, 8vw, 3.4rem); line-height: 1.05; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  p { margin-top: 1rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jamie Chambers<span>.</span></h1>
+  <p>Nothing to see here.</p>
+</main>
+</body>
+</html>
